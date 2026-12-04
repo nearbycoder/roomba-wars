@@ -161,6 +161,28 @@ export function JoinCard({ state, onJoin, onLeave }: JoinCardProps) {
           {state.status === 'joining' || state.status === 'connecting' ? 'Joining…' : 'Enter arena'}
         </button>
       </form>
+      <a
+        href="https://buymeacoffee.com/nearbycoder"
+        target="_blank"
+        rel="noreferrer"
+        style={{ justifySelf: 'center', color: 'inherit', fontSize: '0.8rem', opacity: 0.7 }}
+      >
+        <svg
+          viewBox="0 0 24 24"
+          width="1em"
+          height="1em"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+          aria-hidden="true"
+          style={{ verticalAlign: '-0.125em' }}
+        >
+          <path d="M4 9h13v7a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM17 10h1a3 3 0 0 1 0 6h-1M8 3v2M13 3v2" />
+        </svg>{' '}
+        Buy me a coffee
+      </a>
       {state.self ? (
         <button className="secondary-button" type="button" onClick={onLeave} disabled={state.status !== 'connected'}>
           Disconnect
